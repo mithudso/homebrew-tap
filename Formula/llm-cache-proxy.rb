@@ -1,8 +1,8 @@
 class LlmCacheProxy < Formula
   desc "Byte-exact local caching proxy for the Anthropic Messages API"
   homepage "https://github.com/mithudso/llm-cache-proxy"
-  url "https://github.com/mithudso/llm-cache-proxy/archive/refs/tags/v2.0.6.tar.gz"
-  sha256 "d6240d50162ca19d566d8aeedb7759b31753fd0c9c65d6f084128733397c07c9"
+  url "https://github.com/mithudso/llm-cache-proxy/archive/refs/tags/v2.0.8.tar.gz"
+  sha256 "4077df37bb1884f76b5c2c12ad5d9b3380dc7083975fa6f8b1d9e4117a7fb6cd"
   license "MIT"
 
   depends_on "node"
